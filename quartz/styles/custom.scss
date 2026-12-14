@@ -401,3 +401,19 @@ a.internal img {
 span.bases-card-label {
     display:none;
 }
+
+// Obsidian imageAspectRatio is height/width, the plugin reads it as width/height
+.bases-card-image {
+    aspect-ratio: 1 / 0.55 !important;
+}
+
+// card excerpt: the first meta row, when a date row follows it
+.bases-card-meta .bases-card-row:first-child:not(:last-child) .bases-card-value {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    white-space: normal;
+    font-size: 1rem;
+    font-weight: 400;
+}
