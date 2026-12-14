@@ -99,7 +99,11 @@ plugins:
       renderEngine: katex
     order: 80
   - source: "@quartz-community/citations"
-    enabled: false
+    enabled: true
+    options:
+      # relative to this repository; the vault is cloned next to it on Cloudflare
+      bibliographyFile: "../vault-production/backoffice/literatures/references.bib"
+      csl: apa
     order: 85
   - source: "@quartz-community/hard-line-breaks"
     enabled: true
