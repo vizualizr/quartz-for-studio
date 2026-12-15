@@ -16,7 +16,7 @@ configuration:
     - .obsidian
     - private
   theme:
-    fontOrigin: selfHosted
+    fontOrigin: local
     typography:
       header: Pretendard GOV Variable
       body: Pretendard GOV Variable
@@ -42,6 +42,11 @@ configuration:
         tertiary: "#5c5e6b"
         highlight: rgba(201, 199, 194, 0.08)
         textHighlight: rgba(56, 78, 89, 0.5)
+  links:
+    markdownLinkResolution: absolute
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: true
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -69,27 +74,21 @@ plugins:
       callouts: true
       mermaid: true
       parseTags: true
-      parseArrows: true
       parseBlockReferences: true
       enableInHtmlEmbed: false
       enableYouTubeEmbed: true
       enableVideoEmbed: true
       enableCheckbox: true
-    order: 30
+    order: 40
   - source: "@quartz-community/github-flavored-markdown"
     enabled: true
-    order: 40
+    order: 30
   - source: "@quartz-community/table-of-contents"
     enabled: true
     order: 50
     layout:
       position: right
       priority: 30
-  - source: "@quartz-community/crawl-links"
-    enabled: true
-    options:
-      markdownLinkResolution: absolute
-    order: 60
   - source: "@quartz-community/description"
     enabled: true
     order: 70
@@ -105,9 +104,6 @@ plugins:
       bibliographyFile: "../vault-production/backoffice/literatures/references.bib"
       csl: apa
     order: 85
-  - source: "@quartz-community/hard-line-breaks"
-    enabled: true
-    order: 90
   - source: "@quartz-community/ox-hugo"
     enabled: false
     order: 91
@@ -117,14 +113,12 @@ plugins:
   - source: "@quartz-community/quartz-fonts"
     enabled: true
     options:
-      fontOrigin: selfHosted
+      fontOrigin: local
   - source: "@quartz-themes/core"
     enabled: false
     options:
       theme: default
       mode: both
-  - source: "@quartz-community/remove-draft"
-    enabled: true
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
@@ -146,11 +140,6 @@ plugins:
       display: all
   - source: "@quartz-community/alias-redirects"
     enabled: true
-  - source: "@quartz-community/content-index"
-    enabled: true
-    options:
-      enableSiteMap: true
-      enableRSS: true
   - source: "@quartz-community/favicon"
     enabled: true
   - source: "@quartz-community/og-image"
@@ -267,8 +256,7 @@ plugins:
       limit: 5
   - source: "@quartz-community/spacer"
     enabled: true
-    options: {
-    }
+    options: {}
     order: 25
     layout:
       position: left
@@ -290,8 +278,6 @@ plugins:
         - parent
       excludedProperties: []
       hidePropertiesView: false
-      delimiters: ---
-      language: yaml
     order: 5
     layout:
       position: beforeBody
