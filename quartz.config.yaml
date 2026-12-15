@@ -47,6 +47,8 @@ configuration:
   contentIndex:
     enableSiteMap: true
     enableRSS: true
+  fonts:
+    fontOrigin: local
 plugins:
   - source: "@quartz-community/created-modified-date"
     enabled: true
@@ -110,10 +112,6 @@ plugins:
   - source: "@quartz-community/roam"
     enabled: false
     order: 92
-  - source: "@quartz-community/quartz-fonts"
-    enabled: true
-    options:
-      fontOrigin: local
   - source: "@quartz-themes/core"
     enabled: false
     options:
