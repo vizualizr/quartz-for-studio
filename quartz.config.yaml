@@ -283,9 +283,11 @@ plugins:
     options:
       includeAll: false
       includedProperties:
-        - description
         - tags
-        - aliases
+        - ai-sourced
+        - module
+        - overloaded
+        - parent
       excludedProperties: []
       hidePropertiesView: false
       delimiters: ---

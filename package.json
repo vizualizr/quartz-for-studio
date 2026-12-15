@@ -14,6 +14,7 @@
   "scripts": {
     "//dev": "로컬 테스트: npm run dev",
     "dev": "npx quartz build --serve --directory ../vault-test",
+    "dev:prod": "npx quartz build --serve --directory ../vault-production",
     "//build:prod": "프로덕션 빌드 생성: npm run build:prod",
     "build:test": "npx quartz plugin install && npx quartz build --directory ../vault-test",
     "build:prod": "git clone https://x-access-token:${VAULT_TOKEN}@github.com/vizualizr/studio-vault-production.git ../vault-production && npx quartz plugin install && npx quartz build --directory ../vault-production",
