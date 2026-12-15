@@ -369,8 +369,8 @@ article :is(h4, h5, h6) {
 .bases-card {
     box-shadow: none;
 }
-.bases-card-image {
-    background: none;
+.bases-card-cover {
+    background-color: transparent;
 }
 
 a.internal {
@@ -384,14 +384,14 @@ a.internal img {
 }
 
 
-.bases-card-image {
+.bases-card-cover {
     mix-blend-mode: multiply;
     filter: grayscale(50%);
     will-change: filter, mix-blend-mode;
     transform: translateZ(0)
 }
 
-[saved-theme=dark] .bases-card-image {
+[saved-theme=dark] .bases-card-cover {
     mix-blend-mode:screen;
     filter: grayscale(50%) brightness(80%);
     will-change: filter, mix-blend-mode;
@@ -402,13 +402,9 @@ span.bases-card-label {
     display:none;
 }
 
-// Obsidian imageAspectRatio is height/width, the plugin reads it as width/height
-.bases-card-image {
-    aspect-ratio: 1 / 0.55 !important;
-}
 
-// card excerpt: the first meta row, when a date row follows it
-.bases-card-meta .bases-card-row:first-child:not(:last-child) .bases-card-value {
+// card excerpt: the description row
+.bases-card-row[data-property="description"] .bases-card-value {
     display: -webkit-box;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 3;
